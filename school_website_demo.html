@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang Web Trường Cao đẳng Kỹ thuật</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    header { background: #003366; color: white; padding: 30px 20px; text-align: center; }
+    header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    nav a { font-weight: 500; }
+    section { padding: 60px 0; }
+    footer { background: #003366; color: white; text-align: center; padding: 15px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TRƯỜNG CAO ĐẲNG KỸ THUẬT</h1>
+    <p class="lead">Nâng cao tri thức - Vững bước tương lai</p>
+  </header>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">CDKT</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#gioithieu">Giới thiệu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#nganh">Ngành học</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tuyensinh">Tuyển sinh</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tintuc">Tin tức</a></li>
+          <li class="nav-item"><a class="nav-link" href="#lienhe">Liên hệ</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section id="gioithieu">
+      <h2 class="text-primary">Giới thiệu</h2>
+      <p>Trường Cao đẳng Kỹ thuật đào tạo đa ngành, chú trọng thực hành, hướng đến việc đáp ứng nhu cầu nhân lực kỹ thuật cho xã hội.</p>
+    </section>
+
+    <section id="nganh" class="bg-light">
+      <div class="container">
+        <h2 class="text-primary">Ngành đào tạo</h2>
+        <div class="row">
+          <div class="col-md-3">
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Công nghệ thông tin</h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Điện - Điện tử</h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Cơ khí chế tạo máy</h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Kinh tế & Quản trị</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tuyensinh">
+      <h2 class="text-primary">Tuyển sinh</h2>
+      <p>Nhà trường tuyển sinh các hệ đào tạo Trung cấp, Cao đẳng, Liên thông với nhiều ngành nghề phù hợp nhu cầu xã hội.</p>
+      <p>Thí sinh có thể đăng ký trực tuyến hoặc trực tiếp tại văn phòng tuyển sinh.</p>
+      <button class="btn btn-primary">Đăng ký ngay</button>
+    </section>
+
+    <section id="tintuc" class="bg-light">
+      <h2 class="text-primary">Tin tức - Sự kiện</h2>
+      <ul>
+        <li>Ngày hội việc làm 2025 sẽ diễn ra vào <b>20/09/2025</b>.</li>
+        <li>Lễ khai giảng năm học mới vào <b>05/10/2025</b>.</li>
+      </ul>
+    </section>
+
+    <section id="lienhe">
+      <h2 class="text-primary">Liên hệ</h2>
+      <p><b>Địa chỉ:</b> 123 Đường Nguyễn Trãi, Quận 5, TP. HCM</p>
+      <p><b>Email:</b> info@caodangkythuat.edu.vn</p>
+      <p><b>Điện thoại:</b> (028) 1234 5678</p>
+      <form class="mt-3">
+        <div class="mb-3">
+          <label class="form-label">Họ và tên</label>
+          <input type="text" class="form-control" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Nội dung</label>
+          <textarea class="form-control" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-success">Gửi liên hệ</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Trường Cao đẳng Kỹ thuật. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
